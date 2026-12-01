@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Team | DISO Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="images/diso_lab_logo_v2.png" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">DISO Lab</a>
+      <ul class="nav-links">
+        <li><a href="index.html#news">News</a></li>
+        <li><a href="team.html" class="active">Team</a></li>
+        <li><a href="index.html#research">Research</a></li>
+        <li><a href="index.html#publications">Publications</a></li>
+        <li><a href="index.html#teaching">Teaching</a></li>
+        <li><a href="index.html#tools">Software &amp; Tools</a></li>
+        <li><a href="index.html#join">Join Us</a></li>
+        <li><a href="index.html#contact" class="nav-cta">Contact</a></li>
+      </ul>
+      <button class="nav-hamburger" aria-label="Toggle menu" onclick="toggleNav()">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MOBILE NAV -->
+  <div class="mobile-nav" id="mobile-nav">
+    <a href="index.html#news"         onclick="closeNav()">News</a>
+    <a href="team.html"               onclick="closeNav()">Team</a>
+    <a href="index.html#research"     onclick="closeNav()">Research</a>
+    <a href="index.html#publications" onclick="closeNav()">Publications</a>
+    <a href="index.html#teaching"     onclick="closeNav()">Teaching</a>
+    <a href="index.html#tools"        onclick="closeNav()">Software &amp; Tools</a>
+    <a href="index.html#join"         onclick="closeNav()">Join Us</a>
+    <a href="index.html#contact"      onclick="closeNav()">Contact</a>
+  </div>
+
+  <!-- TEAM -->
+  <section class="section">
+    <div class="container">
+      <a href="index.html#team" class="btn btn-ghost" style="margin-bottom: 2rem; display: inline-flex;">← Back to Home</a>
+
+      <div class="section-header">
+        <p class="section-eyebrow">The people</p>
+        <h2 class="section-title">Our Team</h2>
+      </div>
+
+      <!-- PRINCIPAL INVESTIGATOR -->
+      <h3 class="team-group-title">Principal Investigator</h3>
+      <div class="team-grid">
+
+        <div class="team-card pi" id="ying-kuan-tsai">
+          <img class="team-avatar" src="images/tsai_resized_v2.jpg" alt="Dr. Ying-Kuan (Rick) Tsai" style="object-fit: cover;" />
+          <div class="team-info">
+            <h3>Dr. Ying-Kuan (Rick) Tsai</h3>
+            <p class="team-role">Principal Investigator</p>
+            <p class="team-bio">Dr. Tsai's research focuses on optimizing dynamic engineering systems, with an emphasis on integrating AI/ML, optimization, modern control, and digital twins. He has published over 20 peer-reviewed papers in the fields of engineering design, optimization, manufacturing, control, and digital twins.</p>
+            <p class="team-bio"><strong>Professional History</strong><br>
+              - Assistant Professor, Mechanical Engineering, Texas State University, San Marcos, TX, USA (2026–)<br>
+              - Postdoctoral Scholar, Mechanical Engineering, Northwestern University, Evanston, IL, USA (2024–2026)
+            </p>
+            <p class="team-bio"><strong>Education</strong><br>
+              - Ph.D. in Mechanical Engineering, Texas A&amp;M University, College Station, TX, USA (2023)<br>
+              - M.S. in Mechanical Engineering, National Taiwan University, Taipei, Taiwan (2018)<br>
+              - B.S. in Mechanical Engineering, National Taiwan University of Science and Technology, Taipei, Taiwan (2016)
+            </p>
+            <p class="team-bio"><strong>Teaching Interests:</strong> Design Optimization, Digital Twins, Dynamics and Control, and Numerical Methods</p>
+            <div class="team-links">
+              <a href="https://scholar.google.com/citations?hl=en&authuser=3&user=FnJgFQEAAAAJ" class="tl">Scholar</a>
+              <a href="https://faculty.txst.edu/profile/2705881" class="tl">TXST Profile</a>
+              <a href="https://www.linkedin.com/in/ying-kuan-rick-tsai-49884691/" class="tl">LinkedIn</a>
+              <a href="https://drive.google.com/file/d/1wnWGbhHS1E1gqeeDArSxwpMLTj0KM5x9/view?usp=sharing" class="tl">CV</a>
+              <a href="https://github.com/TsaiYK" class="tl">GitHub</a>
+              <a href="mailto:yktsai@txstate.edu" class="tl">Email</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- PH.D. STUDENTS -->
+      <h3 class="team-group-title">Ph.D. Students</h3>
+      <div class="team-grid">
+
+        <div class="team-card" id="tanvir-ahmed">
+          <img class="team-avatar" src="images/Tanvir Headshot.jpg" alt="Tanvir Ahmed" style="object-fit: cover;" />
+          <div class="team-info">
+            <h3>Tanvir Ahmed</h3>
+            <p class="team-role">Ph.D. Student</p>
+            <p class="team-bio"><strong>Education</strong><br>
+              - Ph.D. in Mechanical and Manufacturing Engineering, Texas State University, San Marcos, TX, USA (Fall 2025 – Present)<br>
+              - M.S. in Mechanical and Manufacturing Engineering (2025), Texas State University, San Marcos, TX, USA.
+            </p>
+            <p class="team-bio"><strong>Research Interests:</strong> Reinforcement learning-based control co-design, digital twins, embedded sensing and machine learning for physical systems, autonomous and robotic systems, SLAM &amp; Navigation.</p>
+            <div class="team-links">
+              <a href="https://tanvirahmedme.com/" class="tl">Website</a>
+              <a href="mailto:wfk20@txstate.edu" class="tl">Email</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="team-card" id="md-muhtasim-fuad">
+          <div class="team-avatar">MF</div>
+          <div class="team-info">
+            <h3>Md Muhtasim Fuad</h3>
+            <p class="team-role">Ph.D. Student</p>
+            <p class="team-bio"><strong>Education</strong><br>
+              - Ph.D. in Mechanical and Manufacturing Engineering, Texas State University, San Marcos, TX, USA (Fall 2025 – Present)<br>
+              - M.S. in Engineering (Major: Mechanical and Manufacturing Engineering), Texas State University, San Marcos, TX, USA (Spring 2024)
+            </p>
+            <p class="team-bio"><strong>Research Interests:</strong> Active learning, Bayesian optimization, Gaussian processes, multi-fidelity modeling, surrogate modeling, data-driven optimization, and design of experiments.</p>
+            <div class="team-links">
+              <a href="mailto:fuad.m@txstate.edu" class="tl">Email</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- UNDERGRADUATE RESEARCH ASSISTANTS -->
+      <h3 class="team-group-title">Undergraduate Research Assistants</h3>
+      <div class="team-grid">
+
+        <div class="team-card" id="sarbajeet-prasad-chaurasiya">
+          <img class="team-avatar" src="images/Sarbajeet_Chaurasiya.jpg" alt="Sarbajeet Prasad Chaurasiya" style="object-fit: cover;" />
+          <div class="team-info">
+            <h3>Sarbajeet Prasad Chaurasiya</h3>
+            <p class="team-role">Undergraduate Research Assistant</p>
+            <p class="team-bio"><strong>Education</strong><br>
+              - B.S. in Mechanical Engineering, Texas State University, San Marcos, TX, USA (Expected Spring 2028)
+            </p>
+            <p class="team-bio"><strong>Research Interests:</strong> Robotics, adaptive control, model predictive control, and the dynamics and control of autonomous systems, including robotic manipulators and aerial vehicles.</p>
+            <p class="team-bio"><strong>Current Research:</strong> Adaptive control of a two-link robotic arm for trajectory tracking and obstacle avoidance under changing conditions.</p>
+          </div>
+        </div>
+
+        <div class="team-card" id="ifechi-diwe">
+          <img class="team-avatar" src="images/Ifechi_Diwe.jpg" alt="Ifechinemerem (Ifechi) Diwe" style="object-fit: cover;" />
+          <div class="team-info">
+            <h3>Ifechinemerem (Ifechi) Diwe</h3>
+            <p class="team-role">Undergraduate Research Assistant</p>
+            <p class="team-bio"><strong>Education</strong><br>
+              - B.S. in Mechanical Engineering (Minor in Applied Mathematics), Texas State University, San Marcos, TX, USA (Fall 2023 – Present)
+            </p>
+            <p class="team-bio"><strong>Research Interests:</strong> Autonomous robotics, precision mechatronics, robotic machining processes, bio-mechatronics and prosthetics, dynamic systems and controls, and applications of machine learning and AI.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- HIRING -->
+      <div class="team-grid">
+        <div class="team-card joining wide">
+          <div class="team-avatar joining-av">+</div>
+          <div class="team-info">
+            <h3>We're hiring</h3>
+            <p class="team-role">Ph.D. · M.S. · Undergraduate</p>
+            <p class="team-bio">We welcome applications from candidates with backgrounds in control, design optimization, machine learning, or engineering science.</p>
+            <div class="team-links"><a href="index.html#join" class="tl">Openings</a> <a href="mailto:yktsai@txstate.edu" class="tl">Email Dr. Tsai</a></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="footer-logo">DISO Lab</span>
+      <span class="footer-copy">© 2026 DISO Lab · Texas State University</span>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="https://scholar.google.com/citations?hl=en&authuser=3&user=FnJgFQEAAAAJ" target="_blank">Google Scholar</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
